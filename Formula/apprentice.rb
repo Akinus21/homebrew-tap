@@ -1,9 +1,9 @@
 class Apprentice < Formula
   desc "Native Linux desktop app for Muse"
   homepage "https://github.com/Akinus21/apprentice"
-  version "0.0.2"
-  url "https://github.com/Akinus21/apprentice/releases/download/v0.0.2/apprentice"
-  sha256 "ae4a56b80f53d5f65245eb7586a291f637c2ff082ff78f5ce2925473441f726c"
+  version "0.0.3"
+  url "https://github.com/Akinus21/apprentice/releases/download/v0.0.3/apprentice"
+  sha256 "5ce61ee9301407ac3aaad179a5a90754e95de128acffbc81c64a3dc7ee82df04"
 
   def install
     bin.install "apprentice"
