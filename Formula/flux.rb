@@ -1,8 +1,8 @@
 class Flux < Formula
   desc "MCP server for AI administration of a Niello OS desktop"
   homepage "https://github.com/Akinus21/flux"
-  version "0.1.1"
-  url "https://github.com/Akinus21/flux/releases/download/v0.1.1/flux"
+  version "0.1.2"
+  url "https://github.com/Akinus21/flux/releases/download/v0.1.2/flux"
   sha256 "2b70058b1aaeda0f6ef0456d231f75caf22f647fce7452bab1df7bb23a6550fe"
 
   def install
