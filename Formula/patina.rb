@@ -1,9 +1,9 @@
 class Patina < Formula
   desc "File browser front end for Corten, the tag-based file system — tags are the folders"
   homepage "https://github.com/Akinus21/patina"
-  version "0.0.2"
-  url "https://github.com/Akinus21/patina/releases/download/v0.0.2/patina-linux-x86_64.tar.gz"
-  sha256 "e349df2e5d332d68cf00315f85e52cabaacb08839ac0361b2e2afabab0af798b"
+  version "0.0.3"
+  url "https://github.com/Akinus21/patina/releases/download/v0.0.3/patina-linux-x86_64.tar.gz"
+  sha256 "c0e726698f53946109190c4c83c834a3c5de80351c89df4b6e861ccb9667d4c8"
 
   def install
     bin.install "patina"
