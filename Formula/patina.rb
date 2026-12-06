@@ -1,9 +1,9 @@
 class Patina < Formula
   desc "File browser front end for Corten, the tag-based file system — tags are the folders"
   homepage "https://github.com/Akinus21/patina"
-  version "0.0.14"
-  url "https://github.com/Akinus21/patina/releases/download/v0.0.14/patina-linux-x86_64.tar.gz"
-  sha256 "87a023f61cdf439d595a14bca5fada484e9ac27ce74ebf17aeae345028bdc213"
+  version "0.0.15"
+  url "https://github.com/Akinus21/patina/releases/download/v0.0.15/patina-linux-x86_64.tar.gz"
+  sha256 "93f2f7f8e9e69ea23509fa688c4c4a714a6b510572bbbe164f10abf0c785e660"
 
   def install
     bin.install "patina"
@@ -12,7 +12,7 @@ class Patina < Formula
     (share/"patina/portals").install "patina.portal"
     (share/"patina/dbus-services").install "org.freedesktop.impl.portal.desktop.patina.service"
     inreplace share/"patina/dbus-services/org.freedesktop.impl.portal.desktop.patina.service",
-              "@@EXEC@@", "#{bin}/patina-portal"
+              "@@EXEC@@", "#{opt_bin}/patina-portal"
   end
 
   test do
