@@ -1,12 +1,12 @@
 class Flux < Formula
   desc "MCP server that lets an AI assistant administer your desktop"
   homepage "https://github.com/Akinus21/flux"
-  version "0.1.11"
-  url "https://github.com/Akinus21/flux/releases/download/v0.1.11/flux-linux-x86_64.tar.gz"
-  sha256 "0ffde45cc6f5750016fb3ff939b6a8de7ab0f39aa89e3c091e589844ed67274b"
+  version "0.1.12"
+  url "https://github.com/Akinus21/flux/releases/download/v0.1.12/flux-linux-x86_64.tar.gz"
+  sha256 "25d0337dd55248028f24496182dfddc75d33781131e6896afb4a3d933f93c600"
 
   def install
-    bin.install "flux"
+    bin.install "flux", "flux-tray"
     # Bundled Tailscale: Flux sets it up on first run when the
     # machine has no Tailscale of its own.
     libexec.install "tailscale", "tailscaled"
@@ -26,6 +26,7 @@ class Flux < Formula
 
   test do
     assert_predicate bin/"flux", :executable?
+    assert_predicate bin/"flux-tray", :executable?
     assert_predicate libexec/"tailscale", :executable?
     assert_predicate libexec/"tailscaled", :executable?
   end
