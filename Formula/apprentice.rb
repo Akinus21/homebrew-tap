@@ -1,12 +1,13 @@
 class Apprentice < Formula
   desc "Native Linux desktop app for Muse"
   homepage "https://github.com/Akinus21/apprentice"
-  version "0.0.3"
-  url "https://github.com/Akinus21/apprentice/releases/download/v0.0.3/apprentice"
-  sha256 "5ce61ee9301407ac3aaad179a5a90754e95de128acffbc81c64a3dc7ee82df04"
+  version "0.0.4"
+  url "https://github.com/Akinus21/apprentice/releases/download/v0.0.4/apprentice-linux-x86_64.tar.gz"
+  sha256 "9770f804c0946dce9995abfa44c136edff6b5ff7f2ac94706cd7a936c7511e12"
 
   def install
     bin.install "apprentice"
+    (share/"applications").install "apprentice.desktop"
   end
 
   # Resident mode: no window at start; notifications + instant
@@ -21,5 +22,6 @@ class Apprentice < Formula
 
   test do
     assert_predicate bin/"apprentice", :executable?
+    assert_predicate share/"applications/apprentice.desktop", :exist?
   end
 end
