@@ -1,9 +1,9 @@
 class NielloSettings < Formula
   desc "Change Niello-specific settings (authentication method) from the command line"
   homepage "https://github.com/Akinus21/niello-settings"
-  version "0.0.0"
-  url "https://github.com/Akinus21/niello-settings/releases/download/v0.0.0/niello-settings"
-  sha256 "f2b067e66a6a9a20f19381c3e8594077874e6c9ccd0bc5d7752a8a7ae0687527"
+  version "0.1.0"
+  url "https://github.com/Akinus21/niello-settings/releases/download/v0.1.0/niello-settings"
+  sha256 "a556e5199a93c9550d27edb930279829212cf78b6953cd44f8599d1cb83d3ca9"
   license "MIT"
 
   def install
