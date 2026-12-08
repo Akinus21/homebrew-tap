@@ -1,13 +1,14 @@
 class NielloSettings < Formula
   desc "Change Niello-specific settings (authentication method) from the command line"
   homepage "https://github.com/Akinus21/niello-settings"
-  version "0.1.2"
-  url "https://github.com/Akinus21/niello-settings/releases/download/v0.1.2/niello-settings"
-  sha256 "0d9cc0c27fd5cced0c716316245c29596a3f6e4cb0fb6c0fa614d17d829336ae"
+  version "0.2.0"
+  url "https://github.com/Akinus21/niello-settings/releases/download/v0.2.0/niello-settings-v0.2.0.tar.gz"
+  sha256 "489e21fd8f32d99de3efe6e9a8e03bbeb26c5959c36cb815d763b958f75d6d3f"
   license "MIT"
 
   def install
     bin.install "niello-settings"
+    bin.install "niello-greeter"
   end
 
   test do
