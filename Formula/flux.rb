@@ -1,9 +1,9 @@
 class Flux < Formula
   desc "MCP server that lets an AI assistant administer your desktop"
   homepage "https://github.com/Akinus21/flux"
-  version "0.1.13"
-  url "https://github.com/Akinus21/flux/releases/download/v0.1.13/flux-linux-x86_64.tar.gz"
-  sha256 "453f70228980f3b3972f9c2561b744536b585f2ec15da96aa7072629fabaaf96"
+  version "0.1.14"
+  url "https://github.com/Akinus21/flux/releases/download/v0.1.14/flux-linux-x86_64.tar.gz"
+  sha256 "679352cac19722b98dfc00329c29f1dd2f7de07d633e672d69585ede54dc3d8a"
 
   def install
     bin.install "flux", "flux-tray"
