@@ -1,16 +1,16 @@
 class Flux < Formula
   desc "MCP server that lets an AI assistant administer your desktop"
   homepage "https://github.com/Akinus21/flux"
-  version "0.1.15"
+  version "0.1.16"
 
   on_intel do
-    url "https://github.com/Akinus21/flux/releases/download/v0.1.15/flux-linux-x86_64.tar.gz"
-    sha256 "303f0296d05b790f5f9f762011fdaac033dabb6614d54770926f2bb9f707e9dc"
+    url "https://github.com/Akinus21/flux/releases/download/v0.1.16/flux-linux-x86_64.tar.gz"
+    sha256 "5af838ef387490033998a3c894f5178c672960c3c6ee890d64d5a9d6ae4d6d73"
   end
 
   on_arm do
-    url "https://github.com/Akinus21/flux/releases/download/v0.1.15/flux-linux-aarch64.tar.gz"
-    sha256 "36e48d5c49f3e1b5dccbc6e683ff42cbec6c98a8a10d86133450c78b36319815"
+    url "https://github.com/Akinus21/flux/releases/download/v0.1.16/flux-linux-aarch64.tar.gz"
+    sha256 "008d901e3656faf46ed1ccfd5d6f0dacca433ffff05dda652587af086490ca3a"
   end
 
   def install
