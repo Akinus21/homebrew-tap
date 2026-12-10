@@ -1,9 +1,9 @@
 class Iron < Formula
   desc "GTK4 keyboard-driven web browser for BlueAK"
   homepage "https://github.com/Akinus21/Iron"
-  version "0.0.298"
-  url "https://github.com/Akinus21/Iron/releases/download/v0.0.298/iron"
-  sha256 "bbd47768b699cf76d8b409f41a974ff811c6da7add0c06c75e38ccc3b14eff8b"
+  version "0.0.299"
+  url "https://github.com/Akinus21/Iron/releases/download/v0.0.299/iron"
+  sha256 "04c60e724c4cf0c7da6801ff50b6d0d3ba370aea3db39110c2c1e0fd0616ba8b"
 
   depends_on "gtk4"
   depends_on "libadwaita"
