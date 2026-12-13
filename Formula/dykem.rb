@@ -1,20 +1,20 @@
 class Dykem < Formula
   desc "Zim-like notes app: Markdown files, live-rendered editor, git sync"
   homepage "https://github.com/Akinus21/dykem"
-  version "0.1.1"
-  url "https://github.com/Akinus21/dykem/releases/download/v0.1.1/dykem"
-  sha256 "fd525862cc63f12a7a4872c98c9bb731716f856333178e39af6afaf7e6b62475"
+  version "0.1.2"
+  url "https://github.com/Akinus21/dykem/releases/download/v0.1.2/dykem"
+  sha256 "dcb9f4aa7ad4a54c40ac2dc343dc11fa0475e52118dfabb3989e44ddd1b14e43"
 
   depends_on "gtk4"
   depends_on "libadwaita"
 
   resource "desktop" do
-    url "https://github.com/Akinus21/dykem/releases/download/v0.1.1/com.akinus21.dykem.desktop"
+    url "https://github.com/Akinus21/dykem/releases/download/v0.1.2/com.akinus21.dykem.desktop"
     sha256 "74a81739ab92512897c7f1274447aee82ded2c311bfafc8e377383c999171e64"
   end
 
   resource "icon" do
-    url "https://github.com/Akinus21/dykem/releases/download/v0.1.1/com.akinus21.dykem.svg"
+    url "https://github.com/Akinus21/dykem/releases/download/v0.1.2/com.akinus21.dykem.svg"
     sha256 "e6e2221c9df10af6f90d6befced8aec72d06d323443224ae5f8ab25e4b457db1"
   end
 
