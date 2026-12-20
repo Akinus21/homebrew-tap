@@ -1,20 +1,20 @@
 class Ingot < Formula
   desc "Cast web pages into standalone apps for the Iron browser runtime"
   homepage "https://github.com/Akinus21/ingot"
-  version "0.1.2"
-  url "https://github.com/Akinus21/ingot/releases/download/v0.1.2/ingot"
-  sha256 "c686b59d81cd42b4732daef2b7c2e9e59fdf06ba8fcdf3c2c847f2fd8b99e8e7"
+  version "0.1.3"
+  url "https://github.com/Akinus21/ingot/releases/download/v0.1.3/ingot"
+  sha256 "398503452e6b51062d14893535de4a7832a805b3d34208082a213c8d049050a6"
 
   depends_on "gtk4"
   depends_on "libadwaita"
 
   resource "desktop" do
-    url "https://github.com/Akinus21/ingot/releases/download/v0.1.2/com.akinus21.ingot.desktop"
+    url "https://github.com/Akinus21/ingot/releases/download/v0.1.3/com.akinus21.ingot.desktop"
     sha256 "8e671e8f673e495aa9f4cb386a8e2e4f784aaad5f0aca86f99a1e0e391d0cb7b"
   end
 
   resource "icon" do
-    url "https://github.com/Akinus21/ingot/releases/download/v0.1.2/com.akinus21.ingot.svg"
+    url "https://github.com/Akinus21/ingot/releases/download/v0.1.3/com.akinus21.ingot.svg"
     sha256 "8d0eed3cea0b8def2f3b6cbd737f558497a67403a6373aa8a5587aa792310359"
   end
 
