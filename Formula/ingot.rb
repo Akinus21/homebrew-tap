@@ -1,21 +1,30 @@
 class Ingot < Formula
   desc "Cast web pages into standalone apps for the Iron browser runtime"
   homepage "https://github.com/Akinus21/ingot"
-  version "0.1.5"
-  url "https://github.com/Akinus21/ingot/releases/download/v0.1.5/ingot"
-  sha256 "2fb45693788dc4458ed9c12f8e77e1f2c1943d766333fe31dcb4b763e2febd40"
+  version "0.1.6"
+  url "https://github.com/Akinus21/ingot/releases/download/v0.1.6/ingot"
+  sha256 "02801b5ca0cae83c55160bbaceee121ddf3733b9ff955255cf230403a23231c3"
 
   depends_on "gtk4"
   depends_on "libadwaita"
 
   resource "desktop" do
-    url "https://github.com/Akinus21/ingot/releases/download/v0.1.5/com.akinus21.ingot.desktop"
+    url "https://github.com/Akinus21/ingot/releases/download/v0.1.6/com.akinus21.ingot.desktop"
     sha256 "8e671e8f673e495aa9f4cb386a8e2e4f784aaad5f0aca86f99a1e0e391d0cb7b"
   end
 
   resource "icon" do
-    url "https://github.com/Akinus21/ingot/releases/download/v0.1.5/com.akinus21.ingot.svg"
+    url "https://github.com/Akinus21/ingot/releases/download/v0.1.6/com.akinus21.ingot.svg"
     sha256 "8d0eed3cea0b8def2f3b6cbd737f558497a67403a6373aa8a5587aa792310359"
+  end
+
+  # The bundled Niello Icons pack (184 icons). Ingot copies
+  # it from share/ingot/icon-pack into its resource dir on
+  # first run; entries pick icons from it and the auto-color
+  # feature recolors from it.
+  resource "icon-pack" do
+    url "https://github.com/Akinus21/ingot/releases/download/v0.1.6/niello-icons.tar.gz"
+    sha256 "ee53428415ce424b8110d707134e11618d890dc902fab593e2993ea98792db49"
   end
 
   def install
@@ -33,6 +42,10 @@ class Ingot < Formula
 
     resource("icon").stage do
       (share/"icons/hicolor/scalable/apps").install "com.akinus21.ingot.svg"
+    end
+
+    resource("icon-pack").stage do
+      (share/"ingot/icon-pack").install Dir["*"]
     end
   end
 
