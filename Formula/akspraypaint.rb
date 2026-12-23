@@ -1,14 +1,14 @@
 class Akspraypaint < Formula
   desc "AKSprayPaint command line utility"
   homepage "https://github.com/Akinus21/AKSprayPaint"
-  url "https://github.com/Akinus21/AKSprayPaint/releases/download/v0.0.142/akspraypaint"
-  sha256 "01b77f6f65f8cc961f573eb6a289457ea358c35d2c05c7723a05e98641c90459"
-  version "0.0.142"
+  url "https://github.com/Akinus21/AKSprayPaint/releases/download/v0.0.143/akspraypaint"
+  sha256 "999d770bbd5fb3c137c504752f0cba2855dda5df22dae02ee8c4bf0aaebd91d5"
+  version "0.0.143"
   license "MIT"
 
   def install
     bin.install "akspraypaint"
-    system "curl -sL https://github.com/Akinus21/AKSprayPaint/releases/download/v0.0.142/matugen -o #{bin}/matugen"
+    system "curl -sL https://github.com/Akinus21/AKSprayPaint/releases/download/v0.0.143/matugen -o #{bin}/matugen"
     chmod "+x", "#{bin}/matugen"
   end
 end
