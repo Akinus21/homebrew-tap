@@ -9,9 +9,12 @@ class Billet < Formula
   depends_on "gtk4"
 
   def install
-    bin.install "billet-v#{version}/billet" => "billet"
-    (share/"applications").install "billet-v#{version}/share/applications/org.blueak.billet.desktop"
-    (share/"icons/hicolor/scalable/apps").install "billet-v#{version}/share/icons/hicolor/scalable/apps/billet.svg"
+    # Homebrew strips the tarball's single root directory
+    # (billet-v<version>/) when unpacking, so the payload
+    # sits at the top of the build dir.
+    bin.install "billet" => "billet"
+    (share/"applications").install "share/applications/org.blueak.billet.desktop"
+    (share/"icons/hicolor/scalable/apps").install "share/icons/hicolor/scalable/apps/billet.svg"
   end
 
   test do
