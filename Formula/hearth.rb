@@ -1,9 +1,9 @@
 class Hearth < Formula
   desc "Console-style launcher for Niello Handheld"
   homepage "https://github.com/Akinus21/Hearth"
-  version "0.0.0"
-  url "https://github.com/Akinus21/Hearth/releases/download/v0.0.0/hearth-v0.0.0.x86_64_linux.tar.gz"
-  sha256 "b8a98dd59b0b66daed0d48a6f3c78753c059c46930d1e1b9dca8e8e6906e9777"
+  version "0.0.1"
+  url "https://github.com/Akinus21/Hearth/releases/download/v0.0.1/hearth-v0.0.1.x86_64_linux.tar.gz"
+  sha256 "e31ac062ddef668ae49c04a0b2d6f291ac3e9860d0cde4e677e11e07e36b8143"
   license "MIT"
 
   depends_on "gtk4"
