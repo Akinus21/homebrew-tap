@@ -9,9 +9,12 @@ class Hearth < Formula
   depends_on "gtk4"
 
   def install
-    bin.install "hearth-v#{version}/hearth" => "hearth"
-    (share/"applications").install "hearth-v#{version}/share/applications/org.blueak.hearth.desktop"
-    (share/"icons/hicolor/scalable/apps").install "hearth-v#{version}/share/icons/hicolor/scalable/apps/hearth.svg"
+    # Homebrew strips the tarball's single root directory
+    # (hearth-v<version>/) when unpacking, so the payload
+    # sits at the top of the build dir.
+    bin.install "hearth" => "hearth"
+    (share/"applications").install "share/applications/org.blueak.hearth.desktop"
+    (share/"icons/hicolor/scalable/apps").install "share/icons/hicolor/scalable/apps/hearth.svg"
   end
 
   test do
