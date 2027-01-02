@@ -1,9 +1,9 @@
 class Temper < Formula
   desc "One updater for every install channel on Niello (bootc, Flatpak, Homebrew, distrobox)"
   homepage "https://github.com/Akinus21/temper"
-  url "https://github.com/Akinus21/temper/releases/download/v0.0.3/temper"
-  sha256 "bfe0dfa5576478eeec4f74a999dda681f1269a53e932c39393211e0a8d33cd77"
-  version "0.0.3"
+  url "https://github.com/Akinus21/temper/releases/download/v0.0.4/temper"
+  sha256 "c1ef44ed3f93de37e00255ba13e6a2b1304692999a21215975f4117e2af2efad"
+  version "0.0.4"
   license "MIT"
 
   def install
