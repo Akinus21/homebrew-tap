@@ -1,16 +1,16 @@
 class PlyAgent < Formula
   desc "Ply worker: probes this machine, registers with Ply Orchestrate, and runs its one assigned layer slice"
   homepage "https://github.com/Akinus21/ply-agent"
-  version "0.2.0"
+  version "0.3.0"
 
   on_intel do
-    url "https://github.com/Akinus21/ply-agent/releases/download/v0.2.0/ply-agent-linux-x86_64.tar.gz"
-    sha256 "d7bd1620eb8ebeb49cdcde317902f66e62a97e80cf4c100a680f520549090836"
+    url "https://github.com/Akinus21/ply-agent/releases/download/v0.3.0/ply-agent-linux-x86_64.tar.gz"
+    sha256 "05daaa0323e1a37178f263481b91ebee16635a11265668a17a430abb8c3f1ca3"
   end
 
   on_arm do
-    url "https://github.com/Akinus21/ply-agent/releases/download/v0.2.0/ply-agent-linux-aarch64.tar.gz"
-    sha256 "60c013cfc4ba3b82e77b77671daaf68b6d54ae41b1e3bbe12f89ef873cccf21a"
+    url "https://github.com/Akinus21/ply-agent/releases/download/v0.3.0/ply-agent-linux-aarch64.tar.gz"
+    sha256 "53b7942a93129c38619bdba95dca501f3c9caf44c441517fb4a7f4a7ea8bfe8d"
   end
 
   def install
