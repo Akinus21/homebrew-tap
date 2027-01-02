@@ -1,16 +1,16 @@
 class PlyOrchestrate < Formula
   desc "Ply server: registry, capacity planner and assignment messenger for a pool of Ply Agents. Never holds the model itself"
   homepage "https://github.com/Akinus21/ply-orchestrate"
-  version "0.1.1"
+  version "0.1.2"
 
   on_intel do
-    url "https://github.com/Akinus21/ply-orchestrate/releases/download/v0.1.1/ply-orchestrate-linux-x86_64.tar.gz"
-    sha256 "b9b1be792e3cc8bf3711102e1cf977a8b491f636ec89a35d4364487997cadabf"
+    url "https://github.com/Akinus21/ply-orchestrate/releases/download/v0.1.2/ply-orchestrate-linux-x86_64.tar.gz"
+    sha256 "216448f76c4c9ffb8808bf293116ee9188e1263aa38d30e0c0b1f4511a4d023c"
   end
 
   on_arm do
-    url "https://github.com/Akinus21/ply-orchestrate/releases/download/v0.1.1/ply-orchestrate-linux-aarch64.tar.gz"
-    sha256 "d28d4e9b6121814ab29ab4a76c9c1dfcb2ee5ee14635b2a0e93043516ce89105"
+    url "https://github.com/Akinus21/ply-orchestrate/releases/download/v0.1.2/ply-orchestrate-linux-aarch64.tar.gz"
+    sha256 "1398048dda41e2b6932b86d1a4e79df63601a3adb77f33c64818003128a97e56"
   end
 
   def install
